@@ -1,85 +1,173 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Daniel%20Nascimento&fontSize=70&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Full%20Stack" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Daniel%20Nascimento&fontSize=70&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20-%20Infraestrutura%20e%20Cloud&descAlignY=58" alt="Banner Daniel Nascimento" />
+</div>
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/daniel-nascimento01/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://danielnascimen-to.github.io/portfolio_tjs13/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-252525?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio" />
+  </a>
+  <a href="mailto:d.nasciimento@live.com">
+    <img src="https://img.shields.io/badge/E--mail-0078D4?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
+  </a>
 </div>
 
 <br>
 
-### 👋 Olá! Bem-vindo(a) ao meu perfil
+## 👋 Olá! Sou Daniel Nascimento
 
-Sou graduando em Sistemas de Informação e Desenvolvedor Full Stack formado pela Generation Brasil. Venho de uma sólida trajetória em Suporte de TI e Infraestrutura, ambiente que afiou meu raciocínio lógico e minha habilidade de diagnosticar falhas complexas sob pressão. Hoje, aplico esse "olhar clínico" na construção de software. Embora atue com o ecossistema JavaScript (React, Node.js, NestJS), meu verdadeiro diferencial é o foco nos fundamentos da engenharia de software: compreendo que ferramentas mudam, mas uma base lógica estruturada resolve problemas em qualquer stack. Busco minha primeira oportunidade como desenvolvedor para somar minha resiliência técnica e maturidade profissional a times inovadores.
+Sou graduando em **Sistemas de Informação** e Desenvolvedor Full Stack formado pela **Generation Brasil** e **Recode**.
 
-- 🎓 Cursando o **6º período de Sistemas de Informação**.
-- 🚀 Desenvolvedor Full Stack formado pelo bootcamp intensivo da **Generation Brasil**.
-- 🎯 Atuei recentemente como **Scrum Master** e Desenvolvedor no projeto colaborativo **VivaCare**.
-- 💡 Foco em código limpo, metodologias ágeis e aprendizado contínuo.
-- 🔍 **Buscando a minha primeira oportunidade oficial como Desenvolvedor Júnior!**
+Minha trajetória profissional começou em **Suporte de TI e Infraestrutura**, experiência que desenvolveu minha capacidade de diagnosticar problemas, investigar falhas e buscar soluções de forma estruturada. Atualmente, aplico essa base no desenvolvimento de software com **Java, Spring Boot, React, TypeScript, Node.js, Python e MySQL**.
+
+Gosto de entender não apenas como implementar uma funcionalidade, mas todo o ciclo que transforma uma ideia em uma aplicação funcional, segura e disponível em produção — da camada de rede e sistema operacional até a nuvem e o deploy.
+
+- 🎓 Graduando em **Sistemas de Informação** (7º período — UVA).
+- 🚀 Desenvolvedor Full Stack formado pela **Generation Brasil** e **Recode**.
+- ☁️ Em formação contínua em **Cloud (AWS), Linux, Redes e Cibersegurança**.
+- 🤝 Atuei como **Scrum Master** e desenvolvedor no projeto colaborativo **VivaCare**.
+- 🎯 Aberto a oportunidades como **Desenvolvedor Júnior**, **Suporte de TI** ou **Cloud Support**.
 
 ---
 
-### 🛠️ Minhas Tecnologias e Ferramentas
+## 🚀 Projeto em destaque
 
+### 🏘️ Vizin — Conectando pessoas e empreendedores locais
 
-**💻 Frontend**
+O Vizin surgiu de uma situação cotidiana: a dificuldade de encontrar profissionais e prestadores de serviços confiáveis na própria região. A partir desse problema, desenvolvi uma plataforma que conecta moradores a empreendedores locais em Niterói e região.
+
+Mais do que um CRUD, o projeto reúne arquitetura Full Stack, segurança, governança administrativa, testes automatizados e pipeline de CI/CD em produção.
+
+**Principais funcionalidades:**
+- 📍 Mapa interativo com geolocalização e busca por proximidade/bairro.
+- 🏪 Cadastro e gerenciamento de negócios, serviços e controle de privacidade de endereço.
+- 👤 Perfis, permissões e governança administrativa (moderação e denúncias).
+- ⭐ Avaliações, comentários, notificações, comunicação e área de capacitação.
+
+**Arquitetura e tecnologias:**
+
+| Camada | Tecnologias |
+| :--- | :--- |
+| Front-end | React 18, TypeScript e Vite |
+| Back-end | Java 21 e Spring Boot 3.5 |
+| Banco de dados | MySQL 8, Spring Data JPA, Hibernate e Flyway |
+| Segurança | Spring Security e JWT |
+| Documentação & Mapas | Springdoc OpenAPI (Swagger) e Leaflet |
+| Testes | JUnit 5, Mockito, Testcontainers e Playwright |
+| CI/CD & Deploy | GitHub Actions, Vercel e Render |
+
+**Acesse o projeto:**
+- 🌐 [Aplicação em produção](https://vizin-rho.vercel.app/mural)
+- 💻 [Repositório no GitHub](https://github.com/danielnascimen-to/vizin)
+- 📚 [Documentação da API — Swagger](https://vizin-api-z26s.onrender.com/swagger-ui/index.html)
+
+---
+
+## 🛠️ Tecnologias e ferramentas
+
+### 💻 Front-end
 <div align="left">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
 </div>
 
-<br>
-
-**⚙️ Backend & Database**
+### ⚙️ Back-end
 <div align="left">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
-  <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens" alt="JWT" />
-  <img src="https://img.shields.io/badge/Jest-323330?style=for-the-badge&logo=Jest&logoColor=white" alt="Jest" />
-  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=Swagger&logoColor=black" alt="Swagger" />
+  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
 </div>
 
-<br>
-
-**🔧 Ferramentas & Versionamento**
+### 🗄️ Banco de dados
 <div align="left">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Flyway-CC0200?style=for-the-badge&logo=flyway&logoColor=white" alt="Flyway" />
+</div>
+
+### 🧪 Testes e documentação
+<div align="left">
+  <img src="https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit 5" />
+  <img src="https://img.shields.io/badge/Mockito-78A641?style=for-the-badge&logo=mockito&logoColor=white" alt="Mockito" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
+  <img src="https://img.shields.io/badge/Testcontainers-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Testcontainers" />
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger" />
+</div>
+
+### ☁️ Cloud, Infraestrutura & Ferramentas
+<div align="left">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render" />
+  <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
   <img src="https://img.shields.io/badge/Insomnia-5849BE?style=for-the-badge&logo=insomnia&logoColor=white" alt="Insomnia" />
 </div>
 
-<br>
+---
 
-### 🧠 Soft Skills & Práticas Ágeis
-`Scrum` `Resolução de Problemas` `Trabalho em Equipe` `Comunicação Assertiva`
+## 🧠 Diferenciais técnicos
+
+- **Troubleshooting e diagnóstico de causa-raiz:** investigação estruturada de falhas entre aplicação, rede e ambiente de produção.
+- **Arquitetura REST segura:** modelagem relacional, versionamento de schema (Flyway), autenticação/autorização com JWT e governança de permissões.
+- **Qualidade e entrega contínua:** testes unitários, de integração e E2E integrados a pipelines de CI/CD.
+- **Colaboração ágil:** vivência prática com Scrum, code review e documentação técnica.
 
 ---
 
-### 📊 Minhas Estatísticas do GitHub
+🐍 Minha atividade no GitHub
 
 <div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=danielnascimen-to&show_icons=true&theme=tokyonight&icon_color=4A90D9&title_color=4A90D9&hide_border=true&bg_color=00000000" height="180em" alt="Estatísticas do GitHub de Daniel"/>
-  &nbsp;&nbsp;
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=danielnascimen-to&layout=compact&theme=tokyonight&title_color=4A90D9&hide_border=true&bg_color=00000000" height="180em" alt="Top Linguagens"/>
+
+  <picture>     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielnascimen-to/danielnascimen-to/output/github-contribution-grid-snake-dark.svg" />     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielnascimen-to/danielnascimen-to/output/github-contribution-grid-snake.svg" />     <img alt="Animação Snake das minhas contribuições" src="https://raw.githubusercontent.com/danielnascimen-to/danielnascimen-to/output/github-contribution-grid-snake.svg" width="100%" />   </picture>
+
 </div>
 
+## 📊 Estatísticas do GitHub
+
+<div align="center">
+
+  <img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="Perfil 3D animado das minhas contribuições no GitHub" />
+
+
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=danielnascimen-to&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
 
 ---
 
-### 🤝 Vamos nos conectar!
+## 🤝 Vamos nos conectar?
+
+Estou aberto a oportunidades, projetos colaborativos e conexões com profissionais da área de tecnologia.
 
 <div align="center">
   <a href="https://www.linkedin.com/in/daniel-nascimento01/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:d.nasciimento@live.com">
-    <img src="https://img.shields.io/badge/E--mail-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/E--mail-0078D4?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
   </a>
   <a href="https://danielnascimen-to.github.io/portfolio_tjs13/" target="_blank">
-    <img src="https://img.shields.io/badge/Meu_Portfólio-252525?style=for-the-badge&logo=mac-os&logoColor=white" alt="Portfólio" />
+    <img src="https://img.shields.io/badge/Portfolio-252525?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio" />
   </a>
 </div>
+
+<div align="center">
+  <br>
+  <i>"Transformando problemas reais em soluções através da tecnologia."</i>
+</div>
+
