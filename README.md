@@ -128,24 +128,39 @@ Mais do que um CRUD, o projeto reúne arquitetura Full Stack, segurança, govern
 
 ---
 
-🐍 Minha atividade no GitHub
+## 🐍 Minha atividade no GitHub
 
 <div align="center">
-
-  <picture>     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielnascimen-to/danielnascimen-to/output/github-contribution-grid-snake-dark.svg" />     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielnascimen-to/danielnascimen-to/output/github-contribution-grid-snake.svg" />     <img alt="Animação Snake das minhas contribuições" src="https://raw.githubusercontent.com/danielnascimen-to/danielnascimen-to/output/github-contribution-grid-snake.svg" width="100%" />   </picture>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielnascimen-to/danielnascimen-to/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielnascimen-to/danielnascimen-to/output/github-contribution-grid-snake.svg">
+    <img src="https://raw.githubusercontent.com/danielnascimen-to/danielnascimen-to/output/github-contribution-grid-snake.svg" alt="Snake das contribuições" width="100%">
+  </picture>
 </div>
 
-## 📊 Estatísticas do GitHub
 
 <div align="center">
-
-  <img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="Perfil 3D animado das minhas contribuições no GitHub" />
-
+  <img src="./profile/stats.svg" height="180" alt="Estatísticas do GitHub">
+  <img src="./profile/top-langs.svg" height="180" alt="Linguagens mais utilizadas">
+</div>
+</div>
 
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=danielnascimen-to&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img
+    src="https://streak-stats.demolab.com/?user=danielnascimen-to&theme=tokyonight&background=0D1117&hide_border=true"
+    width="70%"
+    alt="Sequência de contribuições"
+  />
+</div>
+
+
+<div align="center">
+  <img
+    src="./profile-3d-contrib/profile-night-rainbow.svg"
+    width="100%"
+    alt="Perfil 3D noturno das minhas contribuições"
+  />
 </div>
 
 ---
