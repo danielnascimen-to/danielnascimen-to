@@ -27,7 +27,7 @@ Gosto de entender não apenas como implementar uma funcionalidade, mas todo o ci
 - 🎓 Graduando em **Sistemas de Informação** (7º período — UVA).
 - 🚀 Desenvolvedor Full Stack formado pela **Generation Brasil** e **Recode**.
 - ☁️ Em formação contínua em **Cloud (AWS), Linux, Redes e Cibersegurança**.
-- 🤝 Atuei como **Scrum Master** e desenvolvedor no projeto colaborativo **VivaCare**.
+- 🤝 Atuei como **Scrum Master** e desenvolvedor no projeto colaborativo [**VivaCare**](https://github.com/Javascript13-Grupo02/Projeto-Integrador-06-VivaCare-Frontend).
 - 🎯 Aberto a oportunidades como **Desenvolvedor Júnior**, **Suporte de TI** ou **Cloud Support**.
 
 ---
